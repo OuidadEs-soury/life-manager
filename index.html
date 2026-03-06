@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<meta charset="UTF-8">
+<title>LifeOS Dashboard</title>
+
+<link rel="stylesheet" href="style.css">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body>
+
+<h1>LifeOS</h1>
+
+<div class="container">
+
+<div class="card">
+
+<h2>Tasks</h2>
+
+<input id="taskInput" placeholder="Add task">
+
+<button onclick="addTask()">Add</button>
+
+<ul id="taskList"></ul>
+
+</div>
+
+<div class="card">
+
+<h2>Focus Timer</h2>
+
+<div id="timer">25:00</div>
+
+<button onclick="startTimer()">Start</button>
+
+<button onclick="resetTimer()">Reset</button>
+
+</div>
+
+<div class="card">
+
+<h2>Mood Tracker</h2>
+
+<div class="moods">
+
+<button onclick="setMood('😊')">😊</button>
+<button onclick="setMood('😐')">😐</button>
+<button onclick="setMood('😢')">😢</button>
+<button onclick="setMood('🔥')">🔥</button>
+
+</div>
+
+<p id="todayMood"></p>
+
+</div>
+
+<div class="card">
+
+<h2>Weekly Progress</h2>
+
+<canvas id="chart"></canvas>
+
+</div>
+
+</div>
+
+<script src="chart.js"></script>
+<script src="app.js"></script>
+
+</body>
+</html>
